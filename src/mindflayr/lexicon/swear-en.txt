@@ -1,0 +1,7 @@
+# English swear stems, matched as word prefixes.
+fuck
+shit
+bullshit
+damn
+wtf
+crap

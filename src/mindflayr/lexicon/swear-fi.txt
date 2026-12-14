@@ -1,0 +1,14 @@
+# Finnish swear stems, matched as word prefixes (catches inflections and compounds).
+vittu
+vitu
+perkele
+perkeel
+saatana
+saatan
+helvet
+paska
+jumalaut
+perse
+hitto
+hiton
+kusipää

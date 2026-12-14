@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" data-mood="read">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}} · mindflayr</title>
+<meta name="description" content="{{sub}}">
+<meta name="theme-color" content="#07090b">
+<link rel="icon" type="image/png" href="assets/img/mindflayr-200.png">
+<script>try{var m=localStorage.getItem('mf-mood');if(m)document.documentElement.dataset.mood=m;}catch(e){}</script>
+<link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+<script src="assets/js/record.js" defer></script>
+</head>
+<body>
+<canvas class="haze" aria-hidden="true"></canvas>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html"><img class="brand-mark" src="assets/img/mindflayr-200.png" width="22" height="22" alt="">mindflayr<span class="brand-jp" lang="ja">読心</span></a>
+    <nav class="nav">{{nav}}</nav>
+    <button class="mood" type="button" aria-label="Change the light" title="Change the light"><span class="mood-jp" lang="ja"></span><span class="mood-en"></span></button>
+  </div>
+</header>
+
+<section class="{{hero_class}}">
+  <div class="hero-text">
+    <div class="kicker"><span class="kicker-n">{{num}}</span><span class="kicker-bar"></span>{{label}}</div>
+    <h1>{{title}}</h1>
+    <p>{{sub}}</p>
+  </div>
+  {{hero_art}}
+  <div class="hero-jp" lang="ja" aria-hidden="true">{{jp}}</div>
+</section>
+
+<main class="sheet"><div class="article">
+  {{content}}
+</div></main>
+
+<footer class="footer">
+  <div class="footer-row"><span>mindflayr</span><span lang="ja">指先の信号</span><span>built {{built}}</span><a href="https://github.com/taituo/mindflayr">source</a><a href="https://github.com/taituo/wadachi">wadachi</a></div>
+  <div class="footer-note">The model only sorts. The human decides what matters. Nothing becomes truth without a check. Set in Shippori Mincho B1 and IBM Plex (SIL OFL).</div>
+</footer>
+</body>
+</html>

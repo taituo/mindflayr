@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mindflayr"
+version = "0.0.1"
+description = "Read coding agents' minds from their wadachi records: count, classify, measure, distill"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Tuomas Taini", email = "tuomas.taini@gmail.com" }]
+dependencies = ["wadachi @ git+https://github.com/taituo/wadachi"]
+
+[project.optional-dependencies]
+jev = ["typesafe-sdk>=0.7"]
+laya = ["laya"]
+test = ["pytest>=7"]
+
+[project.scripts]
+mindflayr = "mindflayr.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"mindflayr" = ["lexicon/*.txt"]

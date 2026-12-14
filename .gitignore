@@ -1,0 +1,14 @@
+# Transcripts and anything derived from them never go to git.
+store/
+*.jsonl
+*.jsonl.zst
+reports/
+ground-truth/
+*.log
+*.key
+.env
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+_site/
